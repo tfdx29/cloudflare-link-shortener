@@ -1,0 +1,26 @@
+{
+  "$schema": "https://unpkg.com/wrangler@latest/config-schema.json",
+  "name": "link-shortener-worker",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-02-01",
+  "kv_namespaces": [
+    {
+      "binding": "LINKS_KV",
+      "id": "6734d1bee8bd49178e197933f1f9da6e"
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "link_shortener_db",
+      "database_id": "06672dcd-0121-4708-9e2d-85c9fe13be6b",
+      "migrations_dir": "drizzle",
+    },
+  ],
+  "analytics_engine_datasets": [
+    {
+      "binding": "ANALYTICS",
+      "dataset": "LINK_CLICKS",
+    },
+  ],
+}

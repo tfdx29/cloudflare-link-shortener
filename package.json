@@ -1,0 +1,10 @@
+{
+  "name": "link-shortener-monorepo",
+  "private": true,
+  "scripts": {
+    "dev:worker": "pnpm --filter link-shortener-worker dev",
+    "dev:dashboard": "pnpm --filter link-shortener-dashboard dev",
+    "build:worker": "pnpm --filter link-shortener-worker build",
+    "build:dashboard": "pnpm --filter link-shortener-dashboard build"
+  }
+}

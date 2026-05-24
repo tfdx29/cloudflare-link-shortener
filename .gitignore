@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+.pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+.turbo/
+
+# Cloudflare / Wrangler local simulation
+.wrangler/
+.dev.vars
+
+# Local environment configs
+.env.local
+.env.*.local
+*.local
+
+# Editor and OS logs
+.DS_Store
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
